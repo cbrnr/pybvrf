@@ -21,6 +21,8 @@ A BVRF recording consists of multiple files which are expected to be available i
 
 Optionally, `<fname>.bvri` (impedance file) may also be present.
 
+BVRF is different from the older [BrainVision Core Data Format](https://www.brainproducts.com/support-resources/brainvision-core-data-format-1-0/) (`.vhdr`, `.vmrk`, `.eeg`). To write files in that format, see [pybv](https://github.com/bids-standard/pybv); to read them, see [MNE-Python](https://mne.tools/stable/generated/mne.io.read_raw_brainvision.html).
+
 
 ## Basic usage
 
