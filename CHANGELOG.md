@@ -1,4 +1,6 @@
 ## [UNRELEASED] · YYYY-MM-DD
+### 🌀 Changed
+- Point to pybv and MNE-Python for files in the older BrainVision Core Data Format ([#16](https://github.com/cbrnr/pybvrf/pull/16) by [Stefan Appelhoff](https://github.com/sappelhoff))
 
 ## [0.2.0] · 2026-11-09
 ### 🔧 Fixed
